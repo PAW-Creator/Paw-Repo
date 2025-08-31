@@ -1,0 +1,10 @@
+{
+    "validUser":{
+        "userName":"pai@n.com",
+        "password":"paupaupau"
+    },
+    "invalidUser":{
+        "userName":"pai",
+        "password":"pau"
+    }
+}

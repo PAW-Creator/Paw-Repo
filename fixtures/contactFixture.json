@@ -1,0 +1,14 @@
+{
+    "contact":{
+        "firstName":"Pawan",
+        "lastName":"Maharjan",
+        "dateOfBirth":"1990-06-30",
+        "email":"maharjan@gmail.com",
+        "phone":"9800000000",
+        "address":"nayabazar",
+        "city":"kathmandu",
+        "state":"Bagmati",
+        "postal":"0123",
+        "country":"Nepal"
+    }
+}
